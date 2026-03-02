@@ -1,8 +1,12 @@
 # Proyecto_Marmol
-En este repositorio voy ha hacer una aplicacion para una empresa de marmol.
- -------------------------------------------------------------------------
-MODELO ESTRUCTURAL DEL PROYECTO.
 
+En este repositorio voy a hacer una aplicación para una empresa de mármol.
+
+---
+
+## MODELO ESTRUCTURAL DEL PROYECTO
+
+```text
 marmoles/
 ├─ src/                      # Java
 │  ├─ model/                 # clases: Cliente, Proyecto...
@@ -16,5 +20,3 @@ marmoles/
    └─ WEB-INF/
       ├─ web.xml             # configuración
       └─ lib/                # .jar (mysql-connector, etc.)
- -------------------------------------------------------------------------
- 
